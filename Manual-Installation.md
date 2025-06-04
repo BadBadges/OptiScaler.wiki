@@ -8,7 +8,7 @@
 > [!NOTE]
 > _For FSR2/3-only games that don't have DLSS (e.g. The Callisto Protocol or The Outer Worlds: Spacer's Choice Edition), you have to provide the `nvngx_dlss.dll` in order to use DLSS in Optiscaler - download link e.g. [TechPowerUp](https://www.techpowerup.com/download/nvidia-dlss-dll/) or [Streamline SDK repo](https://github.com/NVIDIAGameWorks/Streamline/tree/main/bin/x64)_
 
-### <img src="https://github.com/user-attachments/assets/5f84e646-2e9f-4405-9ec7-3342177040d0" width="200" /> / <img src="https://github.com/user-attachments/assets/2f09d69b-bf4b-40a6-91c1-e4de61f9fd64" width="150" />
+### <img src="https://github.com/user-attachments/assets/5f84e646-2e9f-4405-9ec7-3342177040d0" width="150" /> / <img src="https://github.com/user-attachments/assets/2f09d69b-bf4b-40a6-91c1-e4de61f9fd64" width="100" />
 
 **`Step-by-step installation:`**  
 **1.** Extract **all** Optiscaler files from the zip **by the main game exe** _(for Unreal Engine games, that's usually the _win_shipping.exe_ in one of the subfolders, generally `<path-to-game>\Game-or-Project-name\Binaries\Win64 or WinGDK\`, **ignore** the `Engine` folder)_  
